@@ -1,0 +1,2 @@
+sofia|24000000|Faculty of Computer Science & Information Technology|Bachelor of Computer Science (Artificial Intelligence)|Student|SCNAPrTGfA6nlU0R4unwAg==|/UQGlgenkz2IeXI+mZ6dWsVVAK8ayvpUCexg6KdR+ZY=|What is your favourite colour?|u7SMvyVfuAvzZNqGy15DoBzK6aCfUmebyHlrdyFXnNA=
+aina|25000000|Faculty of Engineering|Bachelor of Electrical Engineering|Organiser|E/x2YFwxInYTjh8zh54oGA==|ytVmAfvf/rHbx+DBtv26OBMzmQ3iG3FALdjyU10tq6E=|What is your favourite food?|JWAboSnwdXnpopX647j2V2ganhO8UKAUXGm51fDSl/0=
