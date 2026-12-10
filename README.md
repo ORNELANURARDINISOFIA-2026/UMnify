@@ -89,6 +89,7 @@ How to Run
 5\. Ensure Ollama is installed and configured for the AI features.
 
 6\. The organiser access code is UMNIFY-ORG-2026 (for organizer account)
+7\. Open desktop-new for apps that have saved data from the live demo video.
 
 
 
